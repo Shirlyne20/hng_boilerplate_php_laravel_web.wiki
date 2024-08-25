@@ -8,9 +8,10 @@
 ## Creating Configuration Files for the Workers
 
 `cd /etc/supervisor/conf.d`
-`sudo touch boilerplate-be-staging.conf delve-be-dev.conf
-` sudo touch `delve-be-dev.conf`
-
+```
+sudo touch boilerplate-be-staging.conf
+sudo touch `delve-be-dev.conf
+```
 ![evidence1](https://github.com/user-attachments/assets/e95a678a-f329-48eb-8632-57e36b438b38)
 
 ## Edit the Configuration Files
