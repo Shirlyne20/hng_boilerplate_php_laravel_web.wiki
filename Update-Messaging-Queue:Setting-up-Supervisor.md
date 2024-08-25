@@ -44,10 +44,15 @@ stopwaitsecs=3600
 
 [program]: Defines the program name.
 -process_name: Sets the naming pattern for the worker processes.
+
 -command: Specifies the command to run the worker.
+
 -autostart and autorestart: Ensure that the worker starts automatically and restarts if it fails.
+
 -startsecs and startretries: Define how long to wait before considering the worker started and how many times to retry starting it.
+
 -user: Specifies the user under which the worker runs.
+
 -redirect_stderr and stdout_logfile: Handle logging for the worker processes.
 
 Update Supervisor
